@@ -1,0 +1,33 @@
+docs/design/roadmap.md
+  s_60a2aa85f0e67b::t_462596be950774 17
+docs/design/v0.7.0.md
+  s_60a2aa85f0e67b::t_02647078a9a370 38
+  s_60a2aa85f0e67b::t_619ca6f0e2c432 52,80,141
+  s_60a2aa85f0e67b::t_e00eda667c47fb 8,10,14-18,20,47-49,56-62,64,68-73,75-77,84,87-88,90-94,96,100-124,128-137
+  s_60a2aa85f0e67b::t_2cd456b5b8d71b 1-7,9,11,19,44-46,50,53-55,63,65-67,74,78,81-83,85-86,89,95,97-99,125-127,138-140
+  s_60a2aa85f0e67b::t_f631ee627a8c4e 23-33,35-37,39-42
+  s_60a2aa85f0e67b::t_e8a76edb3f22e1 12-13
+  s_60a2aa85f0e67b::t_c8cb3b8be335aa 21-22,34,43
+  s_60a2aa85f0e67b::t_e86757da36998b 51,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "934bd56ba772fbb28da6d29c69dc0064b7af5e1f",
+  "prompts": {},
+  "humans": {
+    "h_7b9c9b6d916cf7": {
+      "author": "Raphael Mitsch <raphael@climatiq.com>"
+    }
+  },
+  "sessions": {
+    "s_60a2aa85f0e67b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0ffabf52-1e80-46a9-9a8b-3873c40f832c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Raphael Mitsch <r.mitsch@proton.me>"
+    }
+  }
+}
