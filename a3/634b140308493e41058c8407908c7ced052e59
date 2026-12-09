@@ -1,0 +1,24 @@
+docs/design/v0.7.0.md
+  s_25361103d818ea::t_39b14120e675f1 18-19,42,93,126-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3634b140308493e41058c8407908c7ced052e59",
+  "prompts": {},
+  "humans": {
+    "h_7b9c9b6d916cf7": {
+      "author": "Raphael Mitsch <raphael@climatiq.com>"
+    }
+  },
+  "sessions": {
+    "s_25361103d818ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "35f4e1ab-08ef-4538-a1c8-afbf137b6e05",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Raphael Mitsch <r.mitsch@proton.me>"
+    }
+  }
+}
