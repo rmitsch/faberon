@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a9c784955c9999f020315743b9302009102e482",
+  "prompts": {},
+  "humans": {
+    "h_7b9c9b6d916cf7": {
+      "author": "Raphael Mitsch <raphael@climatiq.com>"
+    }
+  }
+}
