@@ -10,6 +10,7 @@
 A version is a milestone release, not the whole roadmap. Each phase becomes its own version with its own design doc when its design review happens.
 
 - **v0.6.0: research strategy + quality.** Continuous speculative idea generation while jobs run, using a bounded durable candidate pool. Ideas may reference in-flight experiments. When capacity opens and admission allows it, the proposer selects an idea against the latest lineage and materializes its concrete code patch just in time; materialization still requires a finished parent. Also further tree-search policies, metric direction and richer definitions of best, free-text goals and LLM-as-judge, robust confidence measures, repeated-run aggregation, eval-suite non-regression, constraint-aware exploration, living notes, and free-text stop conditions.
+- **v0.7.0: knowledge base.** Campaign knowledge in four levels: code, ledger, campaign summary, org-wide learnings. An optional org Postgres server receives finished campaigns from each brain (archival ledger) and holds a knowledge base of learnings with evidence. Campaign summaries are ledger events, and successor campaigns read them. See [v0.7.0.md](v0.7.0.md).
 
 ## Open Questions
 
